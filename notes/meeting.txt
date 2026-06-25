@@ -1,0 +1,3 @@
+Meeting with the team today to discuss the new project architecture. 
+We decided to use Spring Boot and MCP for the backend.
+The deadline is next Friday.
